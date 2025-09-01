@@ -1,0 +1,35 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #010713;
+  color: white;
+  line-height: 1.8;
+  font-size: 18px;
+}
+
+h1 {
+  font-size: 32px;
+  text-align: center;
+  color: rgb(246, 242, 242);
+  background-color: #1a237e;
+  padding: 15px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+}
+
+h2 {
+  font-size: 24px;
+  color: #6f9edb;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.imagen-robotica {
+  display: block;
+  margin: auto;
+}
+
+p {
+  margin-bottom: 20px;
+}
